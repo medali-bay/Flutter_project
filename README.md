@@ -1,5 +1,5 @@
 # FocusTimer
-
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-3F51B5?style=for-the-badge&logo=android&logoColor=white)](https://github.com/medali-bay/Flutter_project/releases/latest/download/Timer.apk)
 ## Project Overview
 
 FocusTimer is a mobile application developed using Flutter
